@@ -1,0 +1,6 @@
+{
+  "name": "EmberCrust Kitchen",
+  "description": "Artisan wood-fired pizza, crispy chicken burgers, charcoal wraps, and fast food ordering with live kitchen tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
